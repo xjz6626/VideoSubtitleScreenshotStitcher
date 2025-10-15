@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+*.venv/
+env/
+
+# IDE / Editor config
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project output and temporary files
+# 我们不希望把用户生成的截图上传到代码库
+captures/
